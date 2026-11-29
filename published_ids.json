@@ -1916,5 +1916,26 @@
   "platform_id": "urn:li:ugcPost:7532717194460299266",
   "date": "2026-11-29",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532717194460299266"
+ },
+ "2026-11-28_th_post_reel119": {
+  "platform": "threads",
+  "kind": "th_post",
+  "platform_id": "17920992570496343",
+  "date": "2026-11-29",
+  "url": "https://www.threads.net/@utd_web_team/post/17920992570496343"
+ },
+ "2026-11-29_fb_post_reel120": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1155904310636670",
+  "date": "2026-11-29",
+  "url": "https://www.facebook.com/1155904310636670"
+ },
+ "2026-11-29_fb_post_reel39": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "30292142360387781",
+  "date": "2026-11-29",
+  "url": "https://www.facebook.com/30292142360387781"
  }
 }
