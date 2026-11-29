@@ -1895,5 +1895,26 @@
   "platform_id": "SRNSo1DJSXg",
   "date": "2026-11-28",
   "url": "https://youtu.be/SRNSo1DJSXg"
+ },
+ "2026-11-27_li_post_reel118": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7532716894206857216",
+  "date": "2026-11-29",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532716894206857216"
+ },
+ "2026-11-28_ig_reel_reel119": {
+  "platform": "instagram",
+  "kind": "ig_reel",
+  "platform_id": "18477318394138320",
+  "date": "2026-11-29",
+  "url": "https://www.instagram.com/p/18477318394138320"
+ },
+ "2026-11-27_li_post_reel104": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7532717194460299266",
+  "date": "2026-11-29",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532717194460299266"
  }
 }
