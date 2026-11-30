@@ -1993,5 +1993,26 @@
   "platform_id": "TId-fzNV28M",
   "date": "2026-11-30",
   "url": "https://youtu.be/TId-fzNV28M"
+ },
+ "2026-09-10_ig_reel58": {
+  "platform": "instagram",
+  "kind": "ig_reel",
+  "platform_id": "18190237273421990",
+  "date": "2026-12-01",
+  "url": "https://www.instagram.com/p/18190237273421990"
+ },
+ "2026-11-29_li_post_reel120": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7533316934591791104",
+  "date": "2026-12-01",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533316934591791104"
+ },
+ "2026-11-28_li_post_reel106": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7533316959912968192",
+  "date": "2026-12-01",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533316959912968192"
  }
 }
