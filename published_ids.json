@@ -1965,5 +1965,26 @@
   "platform_id": "urn:li:ugcPost:7533049885420335104",
   "date": "2026-11-30",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533049885420335104"
+ },
+ "2026-11-29_fb_post_reel123": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1838415303975915",
+  "date": "2026-11-30",
+  "url": "https://www.facebook.com/1838415303975915"
+ },
+ "2026-11-29_th_post_reel120": {
+  "platform": "threads",
+  "kind": "th_post",
+  "platform_id": "18484300414118866",
+  "date": "2026-11-30",
+  "url": "https://www.threads.net/@utd_web_team/post/18484300414118866"
+ },
+ "2026-11-30_fb_post_reel40": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1748173686826589",
+  "date": "2026-11-30",
+  "url": "https://www.facebook.com/1748173686826589"
  }
 }
