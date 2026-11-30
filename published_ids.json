@@ -1944,5 +1944,26 @@
   "platform_id": "z4_q7PFS9Bk",
   "date": "2026-11-29",
   "url": "https://youtu.be/z4_q7PFS9Bk"
+ },
+ "2026-11-28_li_post_reel119": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7533049649444745216",
+  "date": "2026-11-30",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533049649444745216"
+ },
+ "2026-11-29_ig_reel_reel113": {
+  "platform": "instagram",
+  "kind": "ig_reel",
+  "platform_id": "18359179600168528",
+  "date": "2026-11-30",
+  "url": "https://www.instagram.com/p/18359179600168528"
+ },
+ "2026-11-28_li_post_reel105": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7533049885420335104",
+  "date": "2026-11-30",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533049885420335104"
  }
 }
