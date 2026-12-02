@@ -2084,5 +2084,12 @@
   "platform_id": "1461080749478959",
   "date": "2026-12-02",
   "url": "https://www.facebook.com/1461080749478959"
+ },
+ "2026-12-02_fb_post_reel42": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1634055521213910",
+  "date": "2026-12-02",
+  "url": "https://www.facebook.com/1634055521213910"
  }
 }
