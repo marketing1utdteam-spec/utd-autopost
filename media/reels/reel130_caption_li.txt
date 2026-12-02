@@ -1,0 +1,8 @@
+Why does a store feel calm? In Noom, it comes down to one number.
+
+Corner radius 16 px, page margins 16 px, gaps between cards and option buttons 8 px. The same module repeats on the home page, collections and product pages, so nothing looks out of place.
+
+Noom is a ready-made store for furniture and art, built on Boutique, our theme in the official Shopify Theme Store. Free to try, you pay only when you publish:
+https://themes.shopify.com/themes/boutique/presets/noom
+
+#Shopify #Ecommerce #ShopifyTheme

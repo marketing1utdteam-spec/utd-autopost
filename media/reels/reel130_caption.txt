@@ -1,0 +1,8 @@
+This whole store is built from one number: 16 pixels.
+
+Rounded corners and the margins around them are 16. The gaps between cards and option buttons are half of it, 8. That's why every page of Noom feels calm and nothing looks out of place: the home page, collections and product pages.
+
+Noom is a ready-made store for furniture and art, a preset of Boutique, our theme in the official Shopify Theme Store. Try it free, pay only when you publish:
+https://themes.shopify.com/themes/boutique/presets/noom
+
+#shopifytheme #shopify #furniturestore
