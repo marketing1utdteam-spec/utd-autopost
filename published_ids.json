@@ -2126,5 +2126,26 @@
   "platform_id": "17924990019455751",
   "date": "2026-12-03",
   "url": "https://www.instagram.com/p/17924990019455751"
+ },
+ "2026-11-30_li_post_post49": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:share:7534090962524880896",
+  "date": "2026-12-03",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7534090962524880896"
+ },
+ "2026-12-01_fb_post_reel127": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1011436921458689",
+  "date": "2026-12-03",
+  "url": "https://www.facebook.com/1011436921458689"
+ },
+ "2026-12-01_li_post_reel127": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7534091320575926272",
+  "date": "2026-12-03",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534091320575926272"
  }
 }
