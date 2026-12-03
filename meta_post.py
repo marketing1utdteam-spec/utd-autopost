@@ -303,39 +303,6 @@ def ig_reel(mp4, caption, dry, cover=None, cover_sec=None, share_to_feed=False):
         if cov_rp: gh_delete(cov_rp, cov_sha)
         print("  🧹 видео и обложка удалены с хостинга")
 
-def ig_story(mp4, dry):
-    """Сторіс Instagram з того самого вертикального ролика (додано 03.12.2026 на прохання Вікторії).
-
-    🔴 Чому окрема функція, а не прапорець у `ig_reel`. У сторіс немає підпису, обкладинки
-    й share_to_feed, а стеля тривалості інша (60 с проти 900 у рілса). Прапорець змішав би
-    два контракти в одному виклику, і помилка в одному тихо ламала б другий.
-
-    🔴 Посилання-стікер через API НЕ ставиться: Graph API його не підтримує. Тому сторіс
-    тут — це впізнаваність і нагадування, а клік іде через профіль. Хто захоче стікер,
-    ставить його руками в застосунку; автоматизація цього не обіцяє.
-    """
-    mp4 = reencode_hi(mp4)
-    stamp = int(time.time()); rp = f"q/{stamp}_story.mp4"; url, sha = gh_upload(mp4, rp)
-    try:
-        cont = graph(f"{IG}/media", {"media_type": "STORIES", "video_url": url})
-        if "id" not in cont: die("story container fail", cont)
-        cid = cont["id"]; print("  story container:", cid, "— жду обработку видео Meta...")
-        for _ in range(40):
-            time.sleep(6)
-            st = graph(cid, {"fields": "status_code,status"}, method='GET')
-            code = st.get("status_code"); print("    status:", code)
-            if code == "FINISHED": break
-            if code == "ERROR": die("story processing error", st)
-        else:
-            die("story timeout", {"last": st})
-        if dry: print("  [dry-run] публикацию не вызываю"); return None
-        pub = graph(f"{IG}/media_publish", {"creation_id": cid})
-        if "id" not in pub: die("story publish fail", pub)
-        print("  ✅ IG Story published:", pub["id"]); return pub["id"]
-    finally:
-        gh_delete(rp, sha)
-        print("  🧹 видео удалено с хостинга")
-
 # ---------- YouTube ----------
 # 🔴 Плейлист для довгих демо. Створений 08.10.2026 на вимогу власника, public.
 # Тримаємо тут, а не в розкладі: це властивість каналу, а не окремого запису.

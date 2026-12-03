@@ -206,7 +206,7 @@ def main():
         f"/{len(known)}, платформ {len(known)-len(missing_p)}/{len(known)}")
 
     # ── 2. Норма є для кожної платформи ──────────────────────────────────────
-    plats = {"instagram", "instagram_story", "youtube", "facebook", "threads", "linkedin", "tiktok"}
+    plats = {"instagram", "youtube", "facebook", "threads", "linkedin", "tiktok"}
     no_daily = [p for p in plats if f'"{p}":' not in src]
     ok("у кожної платформи є добова норма", not no_daily, str(no_daily))
     no_lim = sorted(plats - set(V.LIMITS))
@@ -265,8 +265,6 @@ def main():
         # під час публікації, коли відео наполовину вивантажене. Заміряно: у всіх 18
         # незакритих Shorts обидва поля на місці, тож сувора перевірка тут нікого не
         # чіпає даремно.
-        if e["kind"] == "ig_story":
-            continue     # у сторіс підпису немає за побудовою (API його не приймає)
         if e["kind"] in ("yt_short", "yt_video"):
             mf = os.path.join(HERE, e.get("meta_file", ""))
             if not have(mf):

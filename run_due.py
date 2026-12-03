@@ -40,14 +40,6 @@ def today_brussels():
               f"жорстким +2, узимку можлива помилка на добу")
         return (datetime.datetime.utcnow() + datetime.timedelta(hours=2)).date().isoformat()
 
-def _brussels_hour():
-    """Година за Брюсселем для слотів «ранок/вечір» (той самий пояс, що й дата)."""
-    try:
-        from zoneinfo import ZoneInfo
-        return datetime.datetime.now(ZoneInfo("Europe/Brussels")).hour
-    except Exception:
-        return (datetime.datetime.utcnow() + datetime.timedelta(hours=1)).hour
-
 def env_int(name, default):
     """Ціле з оточення, де ПОРОЖНІЙ рядок теж означає «не задано».
 
@@ -163,8 +155,6 @@ def _post_url(kind, plat_id):
         return f"https://www.threads.net/@utd_web_team/post/{plat_id}"
     if kind == "li_post":
         return f"https://www.linkedin.com/feed/update/{plat_id}"
-    if kind == "ig_story":
-        return None      # сторіс живе 24 год, а media id не дає стабільної адреси
     if kind == "tt_post":
         return None      # TikTok вертає publish_id, а не адресу поста
     return f"https://www.instagram.com/p/{plat_id}"   # IG вертає media id, не shortcode
@@ -288,9 +278,6 @@ def main():
              # = 1 на прогін, а прогонів за добу 3,7 у середньому (мінімум 2 —
              # ноутбук спить). Тобто вузьке місце не стеля, а кількість прогонів і
              # запас контенту: черги Shorts вистачає на 18 діб.
-             # 🔴 Сторіс: 2 на добу, ранок і вечір (рішення Вікторії 03.12.2026).
-             # Окрема стеля — див. PLATFORM; розведення в часі — поле `slot` у записі.
-             "instagram_story": env_int("DAILY_IGS", 2),
              "youtube":   env_int("DAILY_YT", 3),
              "facebook":  env_int("DAILY_FB", 2),
              # 🔴 Стеля 1 → 2 за рішенням Вікторії 02.10.2026, дослівно: «а що
@@ -334,10 +321,7 @@ def main():
                # завантажень, а їхнє власне обмеження «5 користувачів за 24 години»
                # показує, наскільки уважно вони дивляться на автоматизацію.
                "tiktok":    env_int("DAILY_TT", 1)}
-    # 🔴 Сторіс — ОКРЕМА платформа в обліку, а не "instagram". Стеля Instagram — 1 на добу,
-    # і якби сторіс рахувалась туди ж, вона зʼїдала б місце рілса. Це різні полиці:
-    # сторіс живе 24 години й не потрапляє в сітку.
-    PLATFORM = {"ig_post": "instagram", "ig_reel": "instagram", "ig_story": "instagram_story",
+    PLATFORM = {"ig_post": "instagram", "ig_reel": "instagram",
                 "yt_short": "youtube", "yt_video": "youtube", "fb_post": "facebook",
                 "th_post": "threads", "li_post": "linkedin", "tt_post": "tiktok"}
 
@@ -381,7 +365,6 @@ def main():
     did, failed_now, quarantined = [], [], []
     done_run, done_yt, tried = 0, 0, 0
     skipped_by_cap = skipped_by_day = skipped_unsupported = 0
-    skipped_by_slot = 0
     for e in queue:
         if fails.get(e["id"], 0) >= MAX_ATTEMPTS:
             quarantined.append(e["id"])
@@ -391,18 +374,6 @@ def main():
         # счётчики попыток на всех записях сразу — пять таких прогонов, и вся
         # очередь уходит в карантин. Найдено тестом 31.08.2026, где из-за
         # отсутствия media/ упали все 98 записей за один прогон.
-        # 🔴 СЛОТ «ранок / вечір» (додано 03.12.2026, рішення Вікторії: сторіс 2 рази на
-        # день, зранку й увечері). Поле `slot` необовʼязкове: запис без нього поводиться
-        # як і раніше. Межі взято з реального розкладу запусків launchd (09:10, 12:10,
-        # 15:10, 18:10, 21:10 за Києвом = 08:10…20:10 за Брюсселем): у кожне вікно
-        # потрапляють ДВА прогони, тож одне падіння не з'їдає слот.
-        # Перевірка стоїть ДО норми прогону: запис не свого вікна не палить спробу.
-        slot = e.get("slot")
-        if slot and not a.date:
-            hr = _brussels_hour()
-            if (slot == "am" and hr >= 12) or (slot == "pm" and hr < 17):
-                skipped_by_slot += 1
-                continue
         if tried >= MAX_PER_RUN:
             skipped_by_cap += 1
             continue
@@ -455,12 +426,6 @@ def main():
                 cap = _caption(HERE, e, "caption_ig.txt", "caption.txt")
                 plat_id = M.ig_reel(os.path.join(HERE, e["video"]), cap, a.dry_run,
                                     share_to_feed=bool(e.get("share_to_feed")))
-            elif kind == "ig_story":
-                # Без підпису: у сторіс через API його немає. Перевірка відео — під
-                # стелю сторіс (60 с), а не рілса (900 с).
-                if not V.say(vid, "instagram_story"):
-                    raise RuntimeError("відео не пройшло перевірку для сторіс Instagram")
-                plat_id = M.ig_story(vid, a.dry_run)
             elif kind == "yt_short":
                 m = json.load(open(os.path.join(HERE, e["meta_file"])))
                 import utm
@@ -641,8 +606,6 @@ def main():
     if skipped_by_day:
         print(f"\n📅 отложено СУТОЧНОЙ нормой площадки: {skipped_by_day} " +
               "(" + ", ".join(f"{k} {used[k]}/{DAILY[k]}" for k in DAILY) + ")")
-    if skipped_by_slot:
-        print(f"\n⏸ чекають свого слоту (ранок/вечір): {skipped_by_slot}")
     if skipped_by_cap:
         print(f"\n⏸ отложено нормой на этот прогон: {skipped_by_cap} "
               f"(MAX_PER_RUN={MAX_PER_RUN}, MAX_YT_PER_RUN={MAX_YT_PER_RUN})")
