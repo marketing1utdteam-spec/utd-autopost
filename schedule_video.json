@@ -19,5 +19,12 @@
   "kind": "yt_video",
   "video": "media/reels/impression-size-guide.mp4",
   "meta_file": "media/reels/impression-size-guide.json"
+ },
+ {
+  "id": "2026-12-05_yt_video_fuse_5_apps_skip",
+  "date": "2026-12-05",
+  "kind": "yt_video",
+  "video": "media/reels/fuse-5-apps-skip.mp4",
+  "meta_file": "media/reels/fuse-5-apps-skip.json"
  }
 ]
