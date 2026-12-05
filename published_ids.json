@@ -2252,5 +2252,12 @@
   "platform_id": "1872871324029067",
   "date": "2026-12-05",
   "url": "https://www.facebook.com/1872871324029067"
+ },
+ "2026-12-05_yt_short_reel128": {
+  "platform": "youtube",
+  "kind": "yt_short",
+  "platform_id": "VHd2-ZyKuB0",
+  "date": "2026-12-05",
+  "url": "https://youtu.be/VHd2-ZyKuB0"
  }
 }
