@@ -2294,5 +2294,19 @@
   "platform_id": "18646855948030335",
   "date": "2026-12-06",
   "url": "https://www.threads.net/@utd_web_team/post/18646855948030335"
+ },
+ "2026-11-29_fb_post_reel125": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1465752455670190",
+  "date": "2026-12-06",
+  "url": "https://www.facebook.com/1465752455670190"
+ },
+ "2026-12-06_fb_post_reel46": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "4633054320304586",
+  "date": "2026-12-06",
+  "url": "https://www.facebook.com/4633054320304586"
  }
 }
