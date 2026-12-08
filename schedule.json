@@ -13919,5 +13919,47 @@
   "kind": "ig_reel",
   "video": "media/reels/reel134.mp4",
   "caption_file": "media/reels/reel134_caption.txt"
+ },
+ {
+  "id": "2026-12-08_ig_post_post52",
+  "date": "2026-12-08",
+  "kind": "ig_post",
+  "video": "media/ig/post52/post52.mp4",
+  "caption_file": "media/ig/post52/caption.txt"
+ },
+ {
+  "id": "2026-12-08_fb_post_post52",
+  "date": "2026-12-08",
+  "kind": "fb_post",
+  "video": "media/ig/post52/post52.mp4",
+  "caption_file": "media/ig/post52/caption_fb.txt"
+ },
+ {
+  "id": "2026-12-08_th_post_post52",
+  "date": "2026-12-08",
+  "kind": "th_post",
+  "video": "media/ig/post52/post52.mp4",
+  "caption_file": "media/ig/post52/caption_th.txt"
+ },
+ {
+  "id": "2026-12-08_x_post_post52",
+  "date": "2026-12-08",
+  "kind": "x_post",
+  "video": "media/ig/post52/post52.mp4",
+  "caption_file": "media/ig/post52/caption_x.txt"
+ },
+ {
+  "id": "2026-12-08_pin_post_post52",
+  "date": "2026-12-08",
+  "kind": "pin_post",
+  "video": "media/ig/post52/post52.mp4",
+  "caption_file": "media/ig/post52/caption_pin.txt"
+ },
+ {
+  "id": "2026-12-08_li_post_post52",
+  "date": "2026-12-09",
+  "kind": "li_post",
+  "video": "media/ig/post52/post52.mp4",
+  "caption_file": "media/ig/post52/caption_li.txt"
  }
 ]
