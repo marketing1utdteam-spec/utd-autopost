@@ -7624,13 +7624,6 @@
   "caption_file": "media/reels/reel34_caption_pin.txt"
  },
  {
-  "id": "2026-12-07_pin_post_reel135",
-  "date": "2026-12-10",
-  "kind": "pin_post",
-  "video": "media/reels/reel135.mp4",
-  "caption_file": "media/reels/reel135_caption.txt"
- },
- {
   "id": "2026-12-07_th_post_reel133",
   "date": "2026-12-10",
   "kind": "th_post",
@@ -9088,13 +9081,6 @@
   "kind": "fb_post",
   "video": "media/reels/reel71.mp4",
   "caption_file": "media/reels/reel71_caption.txt"
- },
- {
-  "id": "2026-12-07_ig_reel_reel135",
-  "date": "2026-12-31",
-  "kind": "ig_reel",
-  "video": "media/reels/reel135.mp4",
-  "caption_file": "media/reels/reel135_caption.txt"
  },
  {
   "id": "2026-12-23_pin_post_reel86",
