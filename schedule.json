@@ -7652,13 +7652,6 @@
   "caption_file": "media/ig/post51/caption_x.txt"
  },
  {
-  "id": "2026-12-08_x_post_reel134",
-  "date": "2026-12-10",
-  "kind": "x_post",
-  "video": "media/reels/reel134.mp4",
-  "caption_file": "media/reels/reel134_caption.txt"
- },
- {
   "id": "2026-12-11_fb_post_reel51",
   "date": "2026-12-11",
   "kind": "fb_post",
@@ -7713,13 +7706,6 @@
   "kind": "pin_post",
   "video": "media/reels/reel36.mp4",
   "caption_file": "media/reels/reel36_caption_pin.txt"
- },
- {
-  "id": "2026-12-08_th_post_reel134",
-  "date": "2026-12-11",
-  "kind": "th_post",
-  "video": "media/reels/reel134.mp4",
-  "caption_file": "media/reels/reel134_caption.txt"
  },
  {
   "id": "2026-12-03_tt_post_reel131",
@@ -7841,13 +7827,6 @@
   "caption_file": "media/reels/reel53_caption.txt"
  },
  {
-  "id": "2026-12-08_fb_post_reel134",
-  "date": "2026-12-13",
-  "kind": "fb_post",
-  "video": "media/reels/reel134.mp4",
-  "caption_file": "media/reels/reel134_caption.txt"
- },
- {
   "id": "2026-12-01_ig_reel_reel121",
   "date": "2026-12-13",
   "kind": "ig_reel",
@@ -7953,13 +7932,6 @@
   "caption_file": "media/reels/reel41_caption_pin.txt"
  },
  {
-  "id": "2026-12-08_pin_post_reel134",
-  "date": "2026-12-14",
-  "kind": "pin_post",
-  "video": "media/reels/reel134.mp4",
-  "caption_file": "media/reels/reel134_caption.txt"
- },
- {
   "id": "2026-12-08_th_post_reel136",
   "date": "2026-12-14",
   "kind": "th_post",
@@ -7972,13 +7944,6 @@
   "kind": "tt_post",
   "video": "media/reels/reel09.mp4",
   "caption_file": "media/reels/reel09_caption_tt.txt"
- },
- {
-  "id": "2026-12-08_tt_post_reel134",
-  "date": "2026-12-14",
-  "kind": "tt_post",
-  "video": "media/reels/reel134.mp4",
-  "caption_file": "media/reels/reel134_caption.txt"
  },
  {
   "id": "2026-12-14_x_post_reel96",
@@ -8007,13 +7972,6 @@
   "kind": "ig_reel",
   "video": "media/reels/reel128.mp4",
   "caption_file": "media/reels/reel128_caption.txt"
- },
- {
-  "id": "2026-12-08_li_post_reel134",
-  "date": "2026-12-15",
-  "kind": "li_post",
-  "video": "media/reels/reel134.mp4",
-  "caption_file": "media/reels/reel134_caption.txt"
  },
  {
   "id": "2026-12-08_pin_post_reel42",
@@ -9256,13 +9214,6 @@
   "kind": "fb_post",
   "video": "media/reels/reel73.mp4",
   "caption_file": "media/reels/reel73_caption.txt"
- },
- {
-  "id": "2026-12-08_ig_reel_reel134",
-  "date": "2027-01-02",
-  "kind": "ig_reel",
-  "video": "media/reels/reel134.mp4",
-  "caption_file": "media/reels/reel134_caption.txt"
  },
  {
   "id": "2026-12-25_pin_post_reel92",
