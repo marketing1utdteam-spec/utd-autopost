@@ -2546,5 +2546,26 @@
   "platform_id": "urn:li:ugcPost:7536943755472486400",
   "date": "2026-12-11",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536943755472486400"
+ },
+ "2026-12-07_fb_post_reel133": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1808739043521894",
+  "date": "2026-12-11",
+  "url": "https://www.facebook.com/1808739043521894"
+ },
+ "2026-12-08_yt_short_reel136": {
+  "platform": "youtube",
+  "kind": "yt_short",
+  "platform_id": "cAuxGePcf50",
+  "date": "2026-12-11",
+  "url": "https://youtu.be/cAuxGePcf50"
+ },
+ "2026-12-09_th_post_reel137": {
+  "platform": "threads",
+  "kind": "th_post",
+  "platform_id": "17916676926578309",
+  "date": "2026-12-11",
+  "url": "https://www.threads.net/@utd_web_team/post/17916676926578309"
  }
 }
