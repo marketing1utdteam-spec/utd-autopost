@@ -7680,13 +7680,6 @@
   "caption_file": "media/reels/reel61_caption.txt"
  },
  {
-  "id": "2026-12-11_ig_reel_reel139",
-  "date": "2026-12-11",
-  "kind": "ig_reel",
-  "video": "media/reels/reel139.mp4",
-  "caption_file": "media/reels/reel139_caption.txt"
- },
- {
   "id": "2026-12-05_li_post_reel113",
   "date": "2026-12-11",
   "kind": "li_post",
@@ -9878,6 +9871,13 @@
   "kind": "fb_post",
   "video": "media/reels/reel81.mp4",
   "caption_file": "media/reels/reel81_caption.txt"
+ },
+ {
+  "id": "2026-12-11_ig_reel_reel139",
+  "date": "2027-01-10",
+  "kind": "ig_reel",
+  "video": "media/reels/reel139.mp4",
+  "caption_file": "media/reels/reel139_caption.txt"
  },
  {
   "id": "2027-01-01_pin_post_reel10",
