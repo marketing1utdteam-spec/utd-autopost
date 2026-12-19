@@ -2959,5 +2959,19 @@
   "platform_id": "urn:li:ugcPost:7539865207574069248",
   "date": "2026-12-19",
   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539865207574069248"
+ },
+ "2026-12-19_fb_post_reel130": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "2253938692165239",
+  "date": "2026-12-19",
+  "url": "https://www.facebook.com/2253938692165239"
+ },
+ "2026-12-19_yt_short_reel130": {
+  "platform": "youtube",
+  "kind": "yt_short",
+  "platform_id": "dJk73_gwVnU",
+  "date": "2026-12-19",
+  "url": "https://youtu.be/dJk73_gwVnU"
  }
 }
