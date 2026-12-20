@@ -3029,5 +3029,26 @@
   "platform_id": "-NHHruybm6s",
   "date": "2026-12-20",
   "url": "https://youtu.be/-NHHruybm6s"
+ },
+ "2026-12-01_ig_reel_reel127": {
+  "platform": "instagram",
+  "kind": "ig_reel",
+  "platform_id": "18124476028993423",
+  "date": "2026-12-21",
+  "url": "https://www.instagram.com/p/18124476028993423"
+ },
+ "2026-12-19_li_post_reel144": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7540565155135508480",
+  "date": "2026-12-21",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540565155135508480"
+ },
+ "2026-12-20_fb_post_reel145": {
+  "platform": "facebook",
+  "kind": "fb_post",
+  "platform_id": "1195110076385876",
+  "date": "2026-12-21",
+  "url": "https://www.facebook.com/1195110076385876"
  }
 }
