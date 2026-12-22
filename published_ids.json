@@ -3099,5 +3099,19 @@
   "platform_id": "2173478196751115",
   "date": "2026-12-22",
   "url": "https://www.facebook.com/2173478196751115"
+ },
+ "2026-11-17_th_post_reel14": {
+  "platform": "threads",
+  "kind": "th_post",
+  "platform_id": "18083118800778947",
+  "date": "2026-12-22",
+  "url": "https://www.threads.net/@utd_web_team/post/18083118800778947"
+ },
+ "2026-12-21_li_post_reel149": {
+  "platform": "linkedin",
+  "kind": "li_post",
+  "platform_id": "urn:li:ugcPost:7540953861688283136",
+  "date": "2026-12-22",
+  "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540953861688283136"
  }
 }
