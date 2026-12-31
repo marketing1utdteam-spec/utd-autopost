@@ -1,0 +1,17 @@
+A streetwear brand sells sets, colors and drops. Its store should be laid out for that.
+
+The Lace design in our Gain theme already is:
+
+→ A two-color slider: shoppers drag the handle to compare one set in emerald and black.
+→ A set block: hoodie, joggers and beanie side by side, each with its own colors and size.
+→ A product page with color options and a size guide.
+→ A separate page for a new drop, with its story, products and photos.
+
+Gain is a ready-made Shopify theme. Updates and support come from the team that built it.
+
+$100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/gain/presets/lace
+
+The screens are saved pages of the Gain demo store, Lace design. We hid the announcement bar and pop-ups, joined and cropped sections, removed a discount line, one price and two text lines, blurred a building sign and a car, and animated the slider, scrolling and color changes from still screens. The tape is ours. The voice is AI-generated.
+#shopify #ecommerce #shopifytheme #streetwear

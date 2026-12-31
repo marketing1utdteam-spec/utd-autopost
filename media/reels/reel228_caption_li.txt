@@ -1,0 +1,17 @@
+A minimalist store is hard to get right: take too much away, and it looks unfinished.
+
+For a natural clothing brand, the fabric itself can fill the space. The Sable design of our Gain theme is laid out that way:
+
+→ A Materials & Craft page with separate blocks for wool, cotton and linen.
+→ A making-of section, from raw wool to the last button.
+→ A care guide where each question opens in one tap.
+→ A set of three products that builds one outfit, from shirt to shoes.
+
+Gain is a ready-made Shopify theme. You add your own products, photos and facts about your fabrics. Updates and support come from the team that built it.
+
+$100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/gain/presets/sable
+
+The screens are saved pages of the Sable demo store (Gain theme). We hid the announcement bar, pop-ups and the text on the first banner, cropped and joined sections, and animated the page turns and taps from still screens. The labels and the touch dot are ours. The voice is AI-generated.
+#shopify #ecommerce #shopifytheme #webdesign
