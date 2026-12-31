@@ -1,0 +1,10 @@
+Adding a Shopify countdown timer to your sale? If it keeps starting over, shoppers notice. 🐦⏰
+
+1. Pick one real end date
+2. Show the same date to everyone
+3. At zero, end the sale and put the price back
+
+The theme in the video is Fuse by UTD. Its product timer has an End Date setting: you give the product a date, the timer counts down to it, and once the date has passed the page loads without the timer. The price is yours to change back. $280 one-time in the official Shopify Theme Store. Try it free, pay only when you publish. Link in profile.
+
+The cuckoo clock, the shoppers and the sled are our own 3D. The timer on the big board is a recording of a Fuse demo store: we cropped out the price bar, covered the sale labels and added a red frame around the timer. The voice is AI-generated.
+#shopify #countdowntimer #shopifytips #shopifystore #shopifytheme
