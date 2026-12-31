@@ -1,0 +1,17 @@
+An activewear store on Shopify does not have to start from a blank page.
+
+Athletica is a ready-made design inside Victory, our Shopify theme. What is already built:
+
+→ Full-screen video at the top of the home page.
+→ Color swatches: tap a color, and the product photo changes.
+→ A size guide with measurements and the size the model is wearing.
+→ Shoppable photos: tap a piece to open it.
+
+You add your products, photos and prices. Updates and support come from the team that built it.
+
+$320 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/victory/presets/athletica
+
+The screens are saved pages of the Athletica demo store. We scrolled, zoomed and enlarged parts of them, animated the taps and pop-ups, cut sections together, left out a partner-logo section and removed marks from the shoes. The green panel and the lime dot are ours. The voice is AI-generated.
+#shopify #ecommerce #shopifytheme #activewear
