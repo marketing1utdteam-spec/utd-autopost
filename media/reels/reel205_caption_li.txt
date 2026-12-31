@@ -1,0 +1,16 @@
+If you run a Shopify auto parts store, your buyer has one question before any other: will it fit my car?
+
+The answer belongs right next to the price, not in an email thread. Three things to write on every part:
+
+→ The year, or the range of years.
+→ The model, down to the body style.
+→ What it works with: the tire size, the bolt pattern, the matching parts.
+
+The theme in the video is Victory, by UTD, in its Nitro design for auto parts. On the demo, the wheel size and a size guide by car model sit right above the price, and product tabs leave room for longer fitment notes. You write the details yourself: the theme shows them, it doesn't check them for you.
+
+$320 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/victory/presets/nitro
+
+The Bobbin car, the front wheel and the Little Axle store are made up, our own 3D. On the Nitro demo we cropped the page and the size table, hid brand and car names, and added the colored frames. The voice is AI-generated.
+#shopify #ecommerce #autoparts #shopifytheme

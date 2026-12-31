@@ -1,0 +1,10 @@
+Don't leave your Add to cart button behind. 🐶
+
+On a long product page, shoppers scroll down and the button stays at the top. A sticky add to cart follows them: it sits at the bottom of the phone screen all the way down.
+
+It is built into Ultra by UTD. The button scrolls away, and a bar with the price and Add to cart takes its place. You switch it on in the product page settings, no extra app needed.
+
+$100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish. Link in profile.
+
+The kite store is drawn and made up. The electronics page is the live Ultra demo. The voice is AI-generated.
+#shopify #shopifytheme #productpage #ecommerce #shopifytips

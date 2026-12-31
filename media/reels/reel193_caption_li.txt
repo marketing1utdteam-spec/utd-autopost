@@ -1,0 +1,18 @@
+Your store logo needs an eye test.
+
+It looks great on a big screen. Then it lands in a phone header, and all that fine detail turns into a smudge.
+
+Three checks before you upload it to Shopify:
+
+→ Phone header: can you still read the name?
+→ Browser tab: is there a simple icon version? Shopify's Help Center recommends 32 × 32 px for the favicon.
+→ Light and dark: does it show up on both, or do you need a light version too?
+
+If it fails, strip it down. In the video, a busy crest becomes two shapes and a name, and every line of the eye chart is clear.
+
+Moonbowl is a store we made up for the lesson. The real demo at the end is Fuse, a Shopify theme by UTD: $280 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/fuse/presets/fuse
+
+The voice in the video is AI-generated.
+#shopify #shopifytheme #logodesign #ecommerce

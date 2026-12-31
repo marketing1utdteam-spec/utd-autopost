@@ -1,0 +1,16 @@
+Three messages at the top of a store, all moving at once. Which one should a shopper read?
+
+A simple way to write a Shopify announcement bar:
+
+→ List everything it says now.
+→ Keep the one line shoppers need today.
+→ Make it short enough to read in one look.
+
+Example: “Order by 2PM, ships today.”
+
+On the real page: the demo of Boutique, a Shopify theme by UTD, with one line running at the top. We animated that line from a screenshot and drew the light bulbs around it. $160 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/boutique/presets/boutique
+
+The street and the Brolly St. store are our own drawings. The voice is AI-generated.
+#shopify #ecommerce #webdesign #shopifytheme

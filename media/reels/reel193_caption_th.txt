@@ -1,0 +1,5 @@
+Your store logo needs an eye test. Shrink it and check three things: can you read it in a phone header, does it have a simple icon for the browser tab, does it show up on light and on dark?
+
+Moonbowl is a store we made up. The real demo is Fuse, a Shopify theme by UTD, $280 one-time. Try it free, pay only when you publish: https://themes.shopify.com/themes/fuse/presets/fuse
+
+The voice is AI-generated.

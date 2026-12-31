@@ -1,0 +1,20 @@
+How to change your Shopify theme without losing content.
+
+The honest answer has two halves.
+
+What stays: products, collections, menus, pages and blog posts. They are managed in your admin, separate from the theme.
+
+What you set up again: colors, fonts, theme texts, section settings and code edits, including code added by an app. Those belong to the old theme.
+
+A calm way to do it:
+
+→ Add the new theme as a draft. Shoppers still see the old one.
+→ Set up the look and preview it on your own store.
+→ Publish when you are ready. The old theme moves to drafts, so you can switch back.
+
+UTD themes start from $100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://utdweb.team/shopify-themes/
+
+The voice in the video is AI-generated.
+#shopify #shopifytheme #ecommerce #shopifytips

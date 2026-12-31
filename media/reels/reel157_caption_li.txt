@@ -1,0 +1,17 @@
+A photo and a button is not a product page.
+
+Before buyers add anything to the cart, they have four questions. Each one needs its own block:
+
+→ Which one is right for me? Options, with a photo that follows the color.
+→ Is it in stock? The count, right above the price.
+→ When will it arrive? Shipping info, right under the button.
+→ Who do I ask? A question form on the same page.
+
+Two above the button, two below. The order works on any store.
+
+If you would rather start from a finished page: these blocks come with Ultra, our Shopify theme for electronics stores. $100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/ultra/presets/ultra
+
+The voice in the video is AI-generated.
+#shopify #shopifytheme #ecommerce #productpage

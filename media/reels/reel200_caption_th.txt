@@ -1,0 +1,5 @@
+Shoppers scroll down. Your Add to cart button stays at the top, looking sad.
+
+Make it sticky and it follows them down the page. It is built into Ultra, a Shopify theme by UTD. $100 one-time. Try it free, pay only when you publish: https://themes.shopify.com/themes/ultra/presets/ultra
+
+The kite store is made up. The voice is AI-generated.

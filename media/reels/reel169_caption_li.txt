@@ -1,0 +1,16 @@
+Kids pick the toy. Parents pick the store.
+
+A toy store has two audiences. One wants color. The other wants to know the age, the material and whether it is safe.
+
+Sprout, a store design inside our Ultra theme for Shopify, handles both:
+
+→ One tap on the product page opens the description, with the age and the material in it.
+→ Filters narrow the shelf by price, material or size.
+→ An FAQ page answers the safety questions in one place.
+
+$100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/ultra/presets/sprout
+
+The voice in the video is AI-generated.
+#shopify #shopifytheme #ecommerce #toystore

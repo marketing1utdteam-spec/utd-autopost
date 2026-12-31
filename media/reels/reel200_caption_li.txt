@@ -1,0 +1,16 @@
+On a long product page, the Add to cart button is the first thing that scrolls out of sight.
+
+A sticky add to cart fixes that:
+
+→ The shopper scrolls past the main button.
+→ A slim bar shows up at the bottom of the phone screen, with the price and Add to cart.
+→ It stays there down to the end of the page.
+
+In Ultra, our Shopify theme, it is one checkbox in the product page settings: "Enable sticky add to cart". It is off by default, so check it if you already run Ultra.
+
+$100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/ultra/presets/ultra
+
+The kite store is drawn and made up. The electronics page is the live Ultra demo. The voice in the video is AI-generated.
+#shopify #shopifytheme #ecommerce #productpage
