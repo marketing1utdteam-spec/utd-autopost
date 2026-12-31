@@ -1,0 +1,14 @@
+A simple order for a Shopify landing page:
+
+→ One promise. Tell people what they get, in one big line.
+→ Proof. A real photo and three short facts.
+→ One button, so the next step is clear.
+
+In Victory, our ready-made Shopify theme, these sections are already built: slideshow, image with text, banner. You put them in order and add your own photos and words. The screens show Roast, its design for coffee brands. Updates and support come from the team that built it.
+
+$320 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/victory/presets/roast
+
+The screens are from the Roast demo store of our Victory theme. The page in the video is three of its sections (slideshow, image with text, banner) that we stacked ourselves. We hid the first screen's button, the slider arrows, the announcement bar and a pop-up, cropped, enlarged and tinted parts of the screens, and animated the taps. The number tabs, frames and yellow dot are ours. The voice is AI-generated.
+#shopify #landingpagedesign #ecommerce #shopifytheme

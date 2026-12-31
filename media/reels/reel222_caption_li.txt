@@ -1,0 +1,17 @@
+A beauty store on Shopify does not have to start from a blank page.
+
+Allure, our Shopify theme, has a ready-made design for skincare and beauty. What is already built:
+
+→ Shade swatches: tap a shade, and the photo and its name change.
+→ Key ingredients and directions that open on the product page.
+→ A photo of the set: tap a bottle to see what it does.
+→ Set options: the full set or just two products, each with its own stock count.
+
+You add your products, photos and prices. Updates and support come from the team that built it.
+
+$100 one-time in the official Shopify Theme Store. Try it free, pay only when you publish.
+
+https://themes.shopify.com/themes/allure/presets/pristine
+
+The screens are pages of the live Allure demo store for skincare, saved on December 31, 2026. We removed the demo brand's name from the labels and the header, hid prices, descriptions and some blocks, removed the skin-benefit texts from the ingredients, directions and set photo, shortened and enlarged those lists, cut sections together, and enlarged and animated the taps. The peach panel, highlights and round pointer are ours. The voice is AI-generated.
+#shopify #ecommerce #shopifytheme #skincare
