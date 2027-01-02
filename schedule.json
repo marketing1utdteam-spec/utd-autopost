@@ -15461,13 +15461,6 @@
   "caption_file": "media/reels/reel34_caption_x.txt"
  },
  {
-  "id": "2027-01-01_pin_post_reel225",
-  "kind": "pin_post",
-  "video": "media/reels/reel225.mp4",
-  "caption_file": "media/reels/reel225_caption_pin.txt",
-  "date": "2028-02-18"
- },
- {
   "id": "2027-05-01_tt_post_reel13",
   "date": "2028-02-18",
   "kind": "tt_post",
@@ -16399,13 +16392,6 @@
   "caption_file": "media/reels/reel79_caption_tt.txt"
  },
  {
-  "id": "2027-01-01_x_post_reel225",
-  "kind": "x_post",
-  "video": "media/reels/reel225.mp4",
-  "caption_file": "media/reels/reel225_caption_x.txt",
-  "date": "2028-07-21"
- },
- {
   "id": "2027-07-07_tt_post_reel80",
   "date": "2028-07-24",
   "kind": "tt_post",
@@ -16551,12 +16537,5 @@
   "kind": "tt_post",
   "video": "media/reels/reel130.mp4",
   "caption_file": "media/reels/reel130_caption.txt"
- },
- {
-  "id": "2027-01-01_tt_post_reel225",
-  "kind": "tt_post",
-  "video": "media/reels/reel225.mp4",
-  "caption_file": "media/reels/reel225_caption_tt.txt",
-  "date": "2028-09-11"
  }
 ]
